@@ -1,3 +1,8 @@
+/* Darker text for How We Met section */
+#intro p {
+    color: #222222 !important;
+    font-weight: 500;
+}
 @media screen and (max-width: 1200px) {
     header {
         width: 90%;
@@ -13,7 +18,7 @@
 
 @media screen and (max-width: 1024px) {
     .hero .hero-content {
-        padding-top: 50%;
+        padding-top: 15%;
     }
 }
 
@@ -362,5 +367,27 @@
 
     .rsvp {
         padding-top: 20px;
+    }
+}
+/* How We Met text */
+#intro p {
+    color: rgb(28, 54, 83) !important;
+    opacity: 1 !important;
+    font-weight: 500;
+}
+/* Fix Events section spacing */
+.events .leftcol{
+    padding-right:30px !important;
+    border-right:none !important;
+}
+
+.events .rightcol{
+    padding-left:30px !important;
+}
+
+@media (min-width:992px){
+    .events .row{
+        display:flex;
+        align-items:flex-start;
     }
 }
